@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About EliteSync | Our Philosophy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="container nav-content">
+      <a href="index.html" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path
+            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+        </svg>
+        EliteSync
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="https://github.com/imchiranjit/elitesyncapp/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="padding: 8px 16px; font-size: 13px;">Download</a>
+      <button class="nav-toggle" id="menuToggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy-and-policy.html">Privacy</a>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+  </script>
+
+  <main class="container content-page">
+    <h1>Our Vision of Synergy</h1>
+    <p>EliteSync was born out of a simple observation: modern dating has become a game of chance, while it should be a
+      process of discovery. We believe that true "Sync" is not an accident—it's the result of deep alignment across
+      interests, values, and personality.</p>
+
+    <p>As students of <strong>Bhaskaracharya College of Applied Sciences, University of Delhi</strong>, we set out to
+      build a platform that prioritizes genuine connection over monetization. That's why everything in EliteSync is—and
+      will remain—completely <strong>free</strong> for our community.</p>
+
+    <h2>The Science of Choice</h2>
+    <p>We've moved beyond surface-level algorithms. EliteSync leverages high-performance computing and mathematical
+      models to analyze compatibility. By using Cosine Similarity and one-hot encoding, we rank profiles based on how
+      well your worldviews actually intersect.</p>
+
+    <h2>Privacy is the Priority</h2>
+    <p>In a digital age, your most personal information deserves the highest protection. That's why we've built
+      EliteSync on a serverless foundation with Cloudflare, utilizing military-grade encryption (SHA-256) and secure JWT
+      streams. We don't just match you; we protect you.</p>
+
+    <h2>Our Mission</h2>
+    <p>To create a dating ecosystem that values depth over quantity. Whether it's through our ultra-clean,
+      Notion-inspired UI or our mathematically precise distance mapping, every detail is engineered to help high-intent
+      individuals find something real.</p>
+
+    <div style="margin-top: 60px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
+      <div style="padding: 32px; background: var(--off-white); border-radius: 12px; border: 1px solid var(--border-gray);">
+        <h3 style="margin-bottom: 8px; font-weight: 700;">Ashu</h3>
+        <p style="margin: 0; font-size: 14px; color: var(--text-light);">Founder</p>
+      </div>
+      <div style="padding: 32px; background: var(--off-white); border-radius: 12px; border: 1px solid var(--border-gray);">
+        <h3 style="margin-bottom: 8px; font-weight: 700;">Chiranjit Mandal</h3>
+        <p style="margin: 0; font-size: 14px; color: var(--text-light);">Lead Architect & Developer</p>
+      </div>
+    </div>
+
+    <div style="margin-top: 60px; padding: 40px; text-align: center; border-top: 1px solid var(--border-gray);">
+      <h3 style="font-size: 20px; font-weight: 700; color: var(--black); margin-bottom: 4px;">"We don't just find you a
+        match. We find your Sync."</h3>
+      <p
+        style="font-size: 13px; color: var(--text-light); text-transform: uppercase; letter-spacing: 1px; text-align: center;">
+        — motto —
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <div class="logo mb-8" style="font-size: 16px; margin-bottom: 8px;">EliteSync</div>
+        <p>© 2026 EliteSync.</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-and-policy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

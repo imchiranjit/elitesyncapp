@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | EliteSync Data Protection</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="container nav-content">
+      <a href="index.html" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path
+            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+        </svg>
+        EliteSync
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="https://github.com/imchiranjit/elitesyncapp/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="padding: 8px 16px; font-size: 13px;">Download</a>
+      <button class="nav-toggle" id="menuToggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy-and-policy.html" class="active">Privacy</a>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+  </script>
+
+  <main class="container content-page">
+    <h1>Privacy Policy</h1>
+    <p>Last Updated: April 14, 2026</p>
+
+    <p>At EliteSync, we understand that privacy is the cornerstone of a premium matching experience. This policy
+      outlines how we protect and manage your data using our advanced serverless architecture.</p>
+
+    <h2>1. Data Minimization</h2>
+    <p>We only collect the data necessary to perform our mathematical matching logic. This includes your interests,
+      basic profile information, and precise geolocation for distance-aware synchronization.</p>
+
+    <h2>2. Cryptographic Security</h2>
+    <p>Your sensitive data is never stored in plain text. We utilize salted <strong>SHA-256</strong> hashing routines
+      for passwords and personal identifiers. Communication between our serverless handlers and the database is secured
+      using restricted JWT streams and production-grade environment secrets.</p>
+
+    <h2>3. Geolocation & The Haversine Formula</h2>
+    <p>We use your location to calculate distances between potential matches. Our system uses the Haversine formula to
+      compute these distances on-the-fly. We do not maintain a permanent historical log of your movement—only your most
+      recent active coordinate for matching purposes.</p>
+
+    <h2>4. Third-Party Integrations</h2>
+    <p>EliteSync does not sell or trade your personal data. We use industry-standard tools like Google Maps for location
+      picking and Cloudflare for traffic management, but your core profile data remains strictly within the EliteSync
+      ecosystem.</p>
+
+    <h2>5. User Control</h2>
+    <p>As an EliteSync user, you have absolute control over your data. You can update your profile details via our
+      Flutter interface or request full account deletion, which triggers an automated purge of all associated records
+      from our D1 database.</p>
+
+    <div
+      style="margin-top: 60px; padding: 32px; border-top: 1px solid var(--border-gray); font-size: 13px; color: var(--text-light);">
+      <p>For more detailed information regarding our data practices, please contact us.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <div class="logo mb-8" style="font-size: 16px; margin-bottom: 8px;">EliteSync</div>
+        <p>© 2026 EliteSync.</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-and-policy.html" class="active">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

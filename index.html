@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EliteSync | The Science of Premium Matching</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="container nav-content">
+      <a href="index.html" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path
+            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+        </svg>
+        EliteSync
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="https://github.com/imchiranjit/elitesyncapp/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="padding: 8px 16px; font-size: 13px;">Download</a>
+      <button class="nav-toggle" id="menuToggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy-and-policy.html">Privacy</a>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+  </script>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Dating Refined by <br>Mathematical Precision.</h1>
+      <p>Experience the intersection of advanced geospatial logic and personality science. EliteSync is designed for
+        those who value depth, security, and true compatibility.</p>
+      <div style="display: flex; gap: 16px; justify-content: center;">
+        <a href="https://github.com/imchiranjit/elitesyncapp/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download for Android</a>
+        <a href="about.html" class="btn">About Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>Engineered for Excellence</h2>
+        <p>Beyond the surface level. We use technology to find your perfect sync.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+            </svg>
+          </div>
+          <h3>Mathematical Sync</h3>
+          <p>Utilizing <strong>Cosine Similarity</strong> and One-Hot Encoding to rank matches based on deep interest
+            alignment rather than just photos.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </div>
+          <h3>Geospatial Precision</h3>
+          <p>Powered by the <strong>Haversine Formula</strong> for exact earth-radius distance calculations. Find
+            matches exactly where you are.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+              <line x1="9" y1="9" x2="9.01" y2="9" />
+              <line x1="15" y1="9" x2="15.01" y2="9" />
+            </svg>
+          </div>
+          <h3>Personality Sync</h3>
+          <p>Integrates the <strong>Big Five (OCEAN)</strong> model to analyze psychological compatibility, ensuring
+            long-term resonance.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <h3>Military-Grade Privacy</h3>
+          <p>Every interaction is protected by <strong>SHA-256</strong> hashing and standard JWT streams. Your data is
+            encrypted and secure.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3>Verified Community</h3>
+          <p>Stringent OTP verification for every profile ensures that you only interact with real, high-intent
+            individuals.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+              <polyline points="14 2 14 8 20 8" />
+            </svg>
+          </div>
+          <h3>Premium Design</h3>
+          <p>A minimalist, Notion-themed interface built with <strong>Flutter</strong> for high-performance, fluid
+            experiences on every device.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: var(--off-white); border-top: 1px solid var(--border-gray);">
+    <div class="container text-center">
+      <h2>Ready to find your sync?</h2>
+      <p class="mb-8 mt-4" style="color: var(--text-light);">Join a community of high-intent individuals today.</p>
+      <a href="https://github.com/imchiranjit/elitesyncapp/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 16px 40px; font-size: 16px;">Get Started for Free</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <div class="logo mb-8" style="font-size: 16px; margin-bottom: 8px;">EliteSync</div>
+        <p>© 2026 EliteSync.</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-and-policy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
